@@ -28,9 +28,12 @@ tresc_en: >-
   wspomnień”* (“Half a Century of Professor Andrzej Krzywicki’s Seminar: A Few
   Personal Recollections”)](nadzieja-seminarium.pdf), published in *Wiadomości
   Matematyczne* 56(2), 2020, pp. 287–299.
-haslo: Dyfuzja, chemotaksja, wybuchy, operatory nielokalne, równania ośrodków ciągłych
-haslo_en: Diffusion, chemotaxis, blow-up, nonlocal operators, equations of
-  continuum mechanics
+haslo: >-
+  Dyfuzja, chemotaksja, wybuchy, operatory nielokalne, równania ośrodków
+  ciągłych
+haslo_en: >-
+  Diffusion, chemotaxis, blow-up, nonlocal operators, equations of continuum
+  mechanics
 prowadzacy_ze_spisu:
   - _cms/pracownicy/grzegorz-karch.yml
 prowadzacy_spoza:
@@ -48,4 +51,4 @@ Od roku akademickiego **2022/2023** seminarium jest organizowane wspólnie z mat
 
 Informacje o historii seminarium zaczerpnięto z załączonego 
 artykułu Tadeusza Nadziei [*„Pół wieku seminarium profesora Andrzeja Krzywickiego – kilka osobistych wspomnień”*](nadzieja-seminarium.pdf), opublikowanego w „Wiadomościach Matematycznych” 56(2), 2020, s. 287–299.
-
+TEST
